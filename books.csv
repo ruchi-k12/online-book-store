@@ -1,0 +1,21 @@
+book_id,title,author,genre,published_year,price,stock
+1,The Silent Forest,A. Sharma,Fantasy,2000,909.47,6
+2,Whispers of Time,R. Mehta,Fiction,2019,538.25,11
+3,Echoes of the Past,S. Kapoor,Fantasy,1998,700.53,30
+4,The Last Horizon,L. Nair,Fiction,2016,878.94,40
+5,Dreamcatcher,V. Iyer,Romance,1991,281.7,39
+6,The Forgotten Path,M. Reddy,Romance,2003,962.49,11
+7,Shadows of the Mind,K. Desai,Historical,1999,485.92,18
+8,The Golden Compass,P. Banerjee,Science Fiction,1982,257.37,45
+9,Fragments of Light,N. Joshi,Romance,2008,909.97,49
+10,The Hidden Truth,T. Gupta,Historical,1984,217.11,14
+11,Beyond the Stars,C. Rao,Thriller,2011,208.21,16
+12,The Eternal Flame,F. Khan,Fiction,1984,601.43,20
+13,The Crimson Tide,J. Chatterjee,Science Fiction,2003,413.95,34
+14,The Glass Castle,Y. Singh,Thriller,2004,516.2,43
+15,Secrets of the Ocean,D. Fernandes,Fiction,1995,638.21,46
+16,Winds of Destiny,H. Das,Fiction,2003,890.38,43
+17,The Iron Will,O. Kulkarni,Thriller,2001,987.76,45
+18,The Lost World,B. Ghosh,Mystery,2005,801.1,13
+19,Journey to Nowhere,E. Pillai,Fantasy,2021,693.23,40
+20,The Dark Prophecy,Z. Thomas,Fiction,2023,987.78,22
